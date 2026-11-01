@@ -3,13 +3,13 @@
 > **Gary Grigsby's War in the East 2**（东线战争2）的简体中文汉化，以**独立、可整体删除**的 Mod 形式交付。
 > 不改游戏 EXE、不改原 `.scn`、不覆盖原 CSV；删掉 mod 文件夹，游戏即回到英文原样。
 
-**当前主线：v1.7.3（2026-11-01）** ｜ 仓库 [Pig9013/WITE2_CN](https://github.com/Pig9013/WITE2_CN) ｜ [下载最新版](https://github.com/Pig9013/WITE2_CN/releases/latest) ｜ [更新日志](https://github.com/Pig9013/WITE2_CN/blob/main/CHANGELOG.md)
+**当前主线：v1.7.4（2026-11-01）** ｜ 仓库 [Pig9013/WITE2_CN](https://github.com/Pig9013/WITE2_CN) ｜ [下载最新版](https://github.com/Pig9013/WITE2_CN/releases/latest) ｜ [更新日志](https://github.com/Pig9013/WITE2_CN/blob/main/CHANGELOG.md)
 
 ---
 
 ## 一分钟了解
 
-| 项 | 现状（v1.7.3） |
+| 项 | 现状（v1.7.4） |
 |---|---|
 | 已汉化 | 界面、快捷键提示、表格表头、单位与番号、地名、装备、百科标题与链接、战役简报 |
 | 未覆盖 | `.scn` 里的单位悬停、事件、回合摘要；百科正文在游戏内仍显示英文 |
@@ -70,4 +70,4 @@
 
 ---
 
-*本 wiki 依据仓库提交历史、更新日志与 2026-10-23 至 11-01 的开发对话整理。数据快照：2026-11-01 16:55（v1.7.3）；版本以仓库提交为准。*
+*本 wiki 依据仓库提交历史、更新日志与 2026-10-23 至 11-01 的开发对话整理。数据快照：2026-11-01 17:10（v1.7.4）；版本以仓库提交为准。*

@@ -3,17 +3,17 @@
 > **Gary Grigsby's War in the East 2**（东线战争2）的简体中文汉化，以**独立、可整体删除**的 Mod 形式交付。
 > 不改游戏 EXE、不改原 `.scn`、不覆盖原 CSV；删掉 mod 文件夹，游戏即回到英文原样。
 
-**当前主线：v1.6.4（2026-11-01）** ｜ 仓库 [Pig9013/WITE2_CN](https://github.com/Pig9013/WITE2_CN) ｜ [下载最新版](https://github.com/Pig9013/WITE2_CN/releases/latest) ｜ [更新日志](https://github.com/Pig9013/WITE2_CN/blob/main/CHANGELOG.md)
+**当前主线：v1.6.5（2026-11-01）** ｜ 仓库 [Pig9013/WITE2_CN](https://github.com/Pig9013/WITE2_CN) ｜ [下载最新版](https://github.com/Pig9013/WITE2_CN/releases/latest) ｜ [更新日志](https://github.com/Pig9013/WITE2_CN/blob/main/CHANGELOG.md)
 
 ---
 
 ## 一分钟了解
 
-| 项 | 现状（v1.6.4） |
+| 项 | 现状（v1.6.5） |
 |---|---|
 | 已汉化 | 界面、快捷键提示、表格表头、单位与番号、地名、装备、百科标题与链接、战役简报 |
 | 未覆盖 | `.scn` 里的单位悬停、事件、回合摘要；百科正文在游戏内仍显示英文 |
-| 词典 | 72,678 条 |
+| 词典 | 72,596 条 |
 | 字体 | 自带子集字体（DengXian 同 upem 补字），缺字 0 |
 | 完整性 | payload 26 个文件 SHA-256 全通过；188 个场景 CSV 与原始导出行列/表头/BOM 逐项一致 |
 | 运行方式 | `mod\WitE2CN.exe`：建私有 runtime 副本 + 注入原生文本钩子，只在该副本上生效 |
@@ -70,4 +70,4 @@
 
 ---
 
-*本 wiki 依据仓库提交历史、更新日志与 2026-10-23 至 11-01 的开发对话整理。数据截至 2026-11-01 09:03（v1.6.4）。*
+*本 wiki 依据仓库提交历史、更新日志与 2026-10-23 至 11-01 的开发对话整理。数据快照：2026-11-01 09:15（v1.6.5）；版本以仓库提交为准。*

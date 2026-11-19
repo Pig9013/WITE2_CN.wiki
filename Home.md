@@ -3,13 +3,13 @@
 > **Gary Grigsby's War in the East 2**（东线战争2）的简体中文汉化，以**独立、可整体删除**的 Mod 形式交付。
 > 不改游戏 EXE、不改原 `.scn`、不覆盖原 CSV；删掉 mod 文件夹，游戏即回到英文原样。
 
-**当前主线：v1.9.22（2026-11-19）** ｜ 仓库 [Pig9013/WITE2_CN](https://github.com/Pig9013/WITE2_CN) ｜ [下载最新版](https://github.com/Pig9013/WITE2_CN/releases/latest) ｜ [更新日志](https://github.com/Pig9013/WITE2_CN/blob/main/CHANGELOG.md)
+**当前主线：v1.10.1（2026-11-19）** ｜ 仓库 [Pig9013/WITE2_CN](https://github.com/Pig9013/WITE2_CN) ｜ [下载最新版](https://github.com/Pig9013/WITE2_CN/releases/latest) ｜ [更新日志](https://github.com/Pig9013/WITE2_CN/blob/main/CHANGELOG.md)
 
 ---
 
 ## 一分钟了解
 
-| 项 | 现状（v1.9.22） |
+| 项 | 现状（v1.10.1） |
 |---|---|
 | 已汉化 | 界面、快捷键提示、表格表头、单位与番号、地名、装备、百科标题与链接、战役简报 |
 | 未覆盖 | `.scn` 里的单位悬停、事件、回合摘要；百科正文在游戏内仍显示英文 |
@@ -21,7 +21,7 @@
 
 ---
 
-## 最近更新（v1.9.7 → v1.9.22，2026-11-06～19）
+## 最近更新（v1.9.7 → v1.10.1，2026-11-06～19）
 
 | 版本 | 一句话 | 玩家能看到的差别 |
 |---|---|---|
@@ -34,14 +34,14 @@
 | v1.9.15 | 地图主要城市恢复中文：地图标签 69,481 条，四套语言包 100% 命中、缺字 0 | 地图上的主要城市、河名、机场标注回到中文；师徽钩子与文本查表确认无交集 |
 | v1.9.16 | 指挥官报告全面修订 + 道路显示开关修好 + 战斗详情表补齐（另订正 AI 空中辅助标签 1,293 键） | 军衔不再显示成“3月”；军衔、国家、最大指挥、武器类型、撤离目的地都有中文；`ctrl-r` 道路开关恢复；战斗后详情表的短码列补齐 |
 | v1.9.17 | 支援单位一览与部队检索修好；同串异义按地址拆分 | 支援单位对话框列名有中文；部队检索不再把 `guard` 当成「近卫」；战斗详情表的 `DIS` 与单位状态的 `DIS` 各译各的 |
-| v1.9.22 | 可用航空作战群列表为空（第二次）：名字恒等钉死只交回英文**副本**，引擎认的是名字对象本身 | 这一版把 `Luftflotte`、`Luftwaffe`、`Flieger` 开头的名字原样交回调用方自己的字符串，列表恢复；trace 日志能读中文 |
-| v1.9.21 | 可用航空作战群列表为空：AOG 名字被翻译后与引擎内部的航空队英文名对不上（当时判断为按字符串比对，v1.9.22 更正为按名字对象比对） | 空中指挥部「空中指令设置」面板下方的可用航空作战群重新列出来；「已分配 N (M) / 上限 X」「自动（任务 N / 护航 M）」补中文 |
+| v1.10.1 | 可用航空作战群列表为空（第二次）：名字恒等钉死只交回英文**副本**，引擎认的是名字对象本身 | 这一版把 `Luftflotte`、`Luftwaffe`、`Flieger` 开头的名字原样交回调用方自己的字符串，列表恢复；trace 日志能读中文；原定 1.9.22，因属大进步改号 1.10.1 |
+| v1.9.21 | 可用航空作战群列表为空：AOG 名字被翻译后与引擎内部的航空队英文名对不上（当时判断为按字符串比对，v1.10.1 更正为按名字对象比对） | 空中指挥部「空中指令设置」面板下方的可用航空作战群重新列出来；「已分配 N (M) / 上限 X」「自动（任务 N / 护航 M）」补中文 |
 | v1.9.20 | 地面分队名重算 940 条 + 航空部队番号 1,914 条 + 可用航空作战群窗口订正（v1.9.18/v1.9.19 合并发布） | 「第1/第56 步兵师」变成「第56师第1团」；航空队与 AOG 番号成中文；AOG 窗口少若干错译 |
 
-- 本版说明：[Release v1.9.22](https://github.com/Pig9013/WITE2_CN/releases/tag/v1.9.22) ｜ [Release 正文](https://github.com/Pig9013/WITE2_CN/blob/main/docs/Release_v1.9.22.md) ｜ [AOG 名字对象比对](https://github.com/Pig9013/WITE2_CN/blob/main/docs/AOG名字对象比对_v1.9.22.md) ｜ [v1.9.21 排查](https://github.com/Pig9013/WITE2_CN/blob/main/docs/AOG可用列表为空排查_v1.9.21.md) ｜ [AOG 窗口审计 v1.9.18](https://github.com/Pig9013/WITE2_CN/blob/main/docs/AOG列表为空排查_v1.9.18.md) ｜ [同串异义与地址特化](https://github.com/Pig9013/WITE2_CN/blob/main/docs/同串异义与地址特化.md) ｜ [道路显示失效排查](https://github.com/Pig9013/WITE2_CN/blob/main/docs/道路显示失效排查_v1.9.15.md) ｜ [空军 AI 自动分配排查](https://github.com/Pig9013/WITE2_CN/blob/main/docs/空军AI自动分配_排查_v1.9.15.md)
+- 本版说明：[Release v1.10.1](https://github.com/Pig9013/WITE2_CN/releases/tag/v1.10.1) ｜ [Release 正文](https://github.com/Pig9013/WITE2_CN/blob/main/docs/Release_v1.10.1.md) ｜ [AOG 名字对象比对](https://github.com/Pig9013/WITE2_CN/blob/main/docs/AOG名字对象比对_v1.10.1.md) ｜ [v1.9.21 排查](https://github.com/Pig9013/WITE2_CN/blob/main/docs/AOG可用列表为空排查_v1.9.21.md) ｜ [AOG 窗口审计 v1.9.18](https://github.com/Pig9013/WITE2_CN/blob/main/docs/AOG列表为空排查_v1.9.18.md) ｜ [同串异义与地址特化](https://github.com/Pig9013/WITE2_CN/blob/main/docs/同串异义与地址特化.md) ｜ [道路显示失效排查](https://github.com/Pig9013/WITE2_CN/blob/main/docs/道路显示失效排查_v1.9.15.md) ｜ [空军 AI 自动分配排查](https://github.com/Pig9013/WITE2_CN/blob/main/docs/空军AI自动分配_排查_v1.9.15.md)
 - 完整复盘（数字、判据、局限）：[本次更新总览 v1.9.7→v1.9.9](https://github.com/Pig9013/WITE2_CN/blob/main/docs/本次更新总览_v1.9.7-v1.9.9.md) ｜ [同词多译审计](https://github.com/Pig9013/WITE2_CN/blob/main/docs/同词多译审计_v1.9.10.md) ｜ [扫尾审计](https://github.com/Pig9013/WITE2_CN/blob/main/docs/扫尾审计_v1.9.10.md) ｜ [师徽显示修复](https://github.com/Pig9013/WITE2_CN/blob/main/docs/师徽显示修复_v1.9.11.md)
 - 尚未做的事：[交接件 v1.9.9](https://github.com/Pig9013/WITE2_CN/blob/main/docs/交接_v1.9.9.md)
-- 逐版说明：[CHANGELOG](https://github.com/Pig9013/WITE2_CN/blob/main/CHANGELOG.md) ｜ [Release v1.9.22](https://github.com/Pig9013/WITE2_CN/releases/tag/v1.9.22)
+- 逐版说明：[CHANGELOG](https://github.com/Pig9013/WITE2_CN/blob/main/CHANGELOG.md) ｜ [Release v1.10.1](https://github.com/Pig9013/WITE2_CN/releases/tag/v1.10.1)
 
 ---
 

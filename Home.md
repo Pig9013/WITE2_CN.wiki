@@ -3,17 +3,17 @@
 > **Gary Grigsby's War in the East 2**（东线战争2）的简体中文汉化，以**独立、可整体删除**的 Mod 形式交付。
 > 不改游戏 EXE、不改原 `.scn`、不覆盖原 CSV；删掉 mod 文件夹，游戏即回到英文原样。
 
-**当前主线：v1.10.3（2026-11-19）** ｜ 仓库 [Pig9013/WITE2_CN](https://github.com/Pig9013/WITE2_CN) ｜ [下载最新版](https://github.com/Pig9013/WITE2_CN/releases/latest) ｜ [更新日志](https://github.com/Pig9013/WITE2_CN/blob/main/CHANGELOG.md)
+**当前主线：v1.10.7（2026-11-20）** ｜ 仓库 [Pig9013/WITE2_CN](https://github.com/Pig9013/WITE2_CN) ｜ [下载最新版](https://github.com/Pig9013/WITE2_CN/releases/latest) ｜ [更新日志](https://github.com/Pig9013/WITE2_CN/blob/main/CHANGELOG.md)
 
 ---
 
 ## 一分钟了解
 
-| 项 | 现状（v1.10.3） |
+| 项 | 现状（v1.10.7） |
 |---|---|
 | 已汉化 | 界面、快捷键提示、表格表头、单位与番号、地名、装备、百科标题与链接、战役简报 |
 | 未覆盖 | `.scn` 里的单位悬停、事件、回合摘要；百科正文在游戏内仍显示英文 |
-| 词典 | 74,489 条（简/台/港/澳四套语言包各 74,489 条） |
+| 词典 | 74,501 条（简/台/港/澳四套语言包各 74,501 条） |
 | 字体 | 自带子集字体（DengXian 同 upem 补字）：简 2,448 字形，台 2,283、港/澳 2,285；缺字 0 |
 | 完整性 | payload 126 个文件、checksums 125 条 SHA-256 全通过；188 个场景 CSV 与原始导出行列/表头/BOM 逐项一致 |
 | 运行方式 | `mod\WitE2CN.exe`：建私有 runtime 副本 + 注入原生文本钩子，只在该副本上生效；副本按**内容签名**同步，装不装 DLC 都适用 |
@@ -21,10 +21,14 @@
 
 ---
 
-## 最近更新（v1.9.7 → v1.10.3，2026-11-06～19）
+## 最近更新（v1.9.7 → v1.10.7，2026-11-06～20）
 
 | 版本 | 一句话 | 玩家能看到的差别 |
 |---|---|---|
+| v1.10.7 | 「可用航空作战群」在小剧本空列表修好：引擎载入剧本时把航空队/航空军名当**名字对象**缓存，面板按指针身份筛选，凡查表交回的不是调用方源指针（英文副本、中文译名）的 HQ 行全被筛掉 | AG A、Intro1、Red God of War 等剧本的可用航空作战群重新列出来；1941 以外不再空表。23 个剧本逐一核对，11 个 DLC 由同一载入窗口兜底 |
+| v1.10.6 | 「兵器生产」改「武器生产」+ 大小写变体复查 + 语境术语守卫 | 生产表行名按玩家口径统一；`AP HITS`/`HE HITS` 串位、`AIR SUPER`、`AMPHIB SUPPORT` 等一批误译订正 |
+| v1.10.5 | 生产表 `Port`/`Rail`/`Victory` 等 12 处英文补上 + `Major`=少校 误译订正 | 这些格子有中文了；不再出现「轴心国少校」「苏联少校胜利」「少校河流」 |
+| v1.10.4 | 三处界面误译：`Fair`、`Capacity`、`Built`、`____ SPECIAL ____` | 飞行天气档显示「一般」；生产表「产能」「已建成」；分区标题「特别工业（其他工业）」 |
 | v1.10.3 | 「目录含有文件链接」是误报：搬家工具把 Steam 库改成目录联接（junction），旧启动器从游戏目录往上查到它就拒绝启动 | Steam 库被「电脑管家」之类软件搬过家（`C:\Program Files (x86)\Steam` 指向 D 盘）的玩家不再被拒绝启动；日志写「游戏目录经链接解析」，`--where` 给出真实路径 |
 | v1.10.2 | 航空队名的中文显示定案：引擎按名字对象比对、且从不调用系统比较函数 | 航空队/航空军 HQ 名保持英文，可用航空作战群列表与筛选稳定可用；苏军方面军的 `NF` 不再显示成「夜战」；启动器偶发「未将对象引用设置到对象的实例」已修 |
 | v1.9.7 | 地图上没有小河了，根因是美术路径令牌被翻译 | 含小河的剧本河床恢复绘制，不再"只有河名、没有河" |
@@ -40,10 +44,10 @@
 | v1.9.21 | 可用航空作战群列表为空：AOG 名字被翻译后与引擎内部的航空队英文名对不上（当时判断为按字符串比对，v1.10.1 更正为按名字对象比对） | 空中指挥部「空中指令设置」面板下方的可用航空作战群重新列出来；「已分配 N (M) / 上限 X」「自动（任务 N / 护航 M）」补中文 |
 | v1.9.20 | 地面分队名重算 940 条 + 航空部队番号 1,914 条 + 可用航空作战群窗口订正（v1.9.18/v1.9.19 合并发布） | 「第1/第56 步兵师」变成「第56师第1团」；航空队与 AOG 番号成中文；AOG 窗口少若干错译 |
 
-- 本版说明：[Release v1.10.3](https://github.com/Pig9013/WITE2_CN/releases/tag/v1.10.3) ｜ [Release 正文 v1.10.3](https://github.com/Pig9013/WITE2_CN/blob/main/docs/Release_v1.10.3.md) ｜ [链接目录误报排查](https://github.com/Pig9013/WITE2_CN/blob/main/docs/链接目录误报_v1.10.3.md) ｜ [Release v1.10.2](https://github.com/Pig9013/WITE2_CN/releases/tag/v1.10.2) ｜ [Release 正文](https://github.com/Pig9013/WITE2_CN/blob/main/docs/Release_v1.10.2.md) ｜ [缩写核查 v1.10.1](https://github.com/Pig9013/WITE2_CN/blob/main/docs/缩写核查_v1.10.1.md) ｜ [AOG 原地改写实验 v1.10.2](https://github.com/Pig9013/WITE2_CN/blob/main/docs/AOG原地改写_v1.10.2.md) ｜ [AOG 名字对象比对](https://github.com/Pig9013/WITE2_CN/blob/main/docs/AOG名字对象比对_v1.10.1.md) ｜ [v1.9.21 排查](https://github.com/Pig9013/WITE2_CN/blob/main/docs/AOG可用列表为空排查_v1.9.21.md) ｜ [AOG 窗口审计 v1.9.18](https://github.com/Pig9013/WITE2_CN/blob/main/docs/AOG列表为空排查_v1.9.18.md) ｜ [同串异义与地址特化](https://github.com/Pig9013/WITE2_CN/blob/main/docs/同串异义与地址特化.md) ｜ [道路显示失效排查](https://github.com/Pig9013/WITE2_CN/blob/main/docs/道路显示失效排查_v1.9.15.md) ｜ [空军 AI 自动分配排查](https://github.com/Pig9013/WITE2_CN/blob/main/docs/空军AI自动分配_排查_v1.9.15.md)
+- 本版说明：[Release v1.10.7](https://github.com/Pig9013/WITE2_CN/releases/tag/v1.10.7) ｜ [Release 正文 v1.10.7](https://github.com/Pig9013/WITE2_CN/blob/main/docs/Release_v1.10.7.md) ｜ [全剧本空军指挥部覆盖](https://github.com/Pig9013/WITE2_CN/blob/main/docs/全剧本空军指挥部覆盖_v1.10.7.md) ｜ [Release v1.10.6](https://github.com/Pig9013/WITE2_CN/releases/tag/v1.10.6) ｜ [Release v1.10.5](https://github.com/Pig9013/WITE2_CN/releases/tag/v1.10.5) ｜ [Release v1.10.4](https://github.com/Pig9013/WITE2_CN/releases/tag/v1.10.4) ｜ [Release v1.10.3](https://github.com/Pig9013/WITE2_CN/releases/tag/v1.10.3) ｜ [Release 正文 v1.10.3](https://github.com/Pig9013/WITE2_CN/blob/main/docs/Release_v1.10.3.md) ｜ [链接目录误报排查](https://github.com/Pig9013/WITE2_CN/blob/main/docs/链接目录误报_v1.10.3.md) ｜ [Release v1.10.2](https://github.com/Pig9013/WITE2_CN/releases/tag/v1.10.2) ｜ [Release 正文](https://github.com/Pig9013/WITE2_CN/blob/main/docs/Release_v1.10.2.md) ｜ [缩写核查 v1.10.1](https://github.com/Pig9013/WITE2_CN/blob/main/docs/缩写核查_v1.10.1.md) ｜ [AOG 原地改写实验 v1.10.2](https://github.com/Pig9013/WITE2_CN/blob/main/docs/AOG原地改写_v1.10.2.md) ｜ [AOG 名字对象比对](https://github.com/Pig9013/WITE2_CN/blob/main/docs/AOG名字对象比对_v1.10.1.md) ｜ [v1.9.21 排查](https://github.com/Pig9013/WITE2_CN/blob/main/docs/AOG可用列表为空排查_v1.9.21.md) ｜ [AOG 窗口审计 v1.9.18](https://github.com/Pig9013/WITE2_CN/blob/main/docs/AOG列表为空排查_v1.9.18.md) ｜ [同串异义与地址特化](https://github.com/Pig9013/WITE2_CN/blob/main/docs/同串异义与地址特化.md) ｜ [道路显示失效排查](https://github.com/Pig9013/WITE2_CN/blob/main/docs/道路显示失效排查_v1.9.15.md) ｜ [空军 AI 自动分配排查](https://github.com/Pig9013/WITE2_CN/blob/main/docs/空军AI自动分配_排查_v1.9.15.md)
 - 完整复盘（数字、判据、局限）：[本次更新总览 v1.9.7→v1.9.9](https://github.com/Pig9013/WITE2_CN/blob/main/docs/本次更新总览_v1.9.7-v1.9.9.md) ｜ [同词多译审计](https://github.com/Pig9013/WITE2_CN/blob/main/docs/同词多译审计_v1.9.10.md) ｜ [扫尾审计](https://github.com/Pig9013/WITE2_CN/blob/main/docs/扫尾审计_v1.9.10.md) ｜ [师徽显示修复](https://github.com/Pig9013/WITE2_CN/blob/main/docs/师徽显示修复_v1.9.11.md)
 - 尚未做的事：[交接件 v1.9.9](https://github.com/Pig9013/WITE2_CN/blob/main/docs/交接_v1.9.9.md)
-- 逐版说明：[CHANGELOG](https://github.com/Pig9013/WITE2_CN/blob/main/CHANGELOG.md) ｜ [Release v1.10.3](https://github.com/Pig9013/WITE2_CN/releases/tag/v1.10.3)
+- 逐版说明：[CHANGELOG](https://github.com/Pig9013/WITE2_CN/blob/main/CHANGELOG.md) ｜ [Release v1.10.7](https://github.com/Pig9013/WITE2_CN/releases/tag/v1.10.7)
 
 ---
 
@@ -96,4 +100,4 @@
 
 ---
 
-*本 wiki 依据仓库提交历史、更新日志与 2026-10-23 至 11-19 的开发记录整理。数据快照：2026-11-19（v1.10.3）；版本以仓库提交为准。*
+*本 wiki 依据仓库提交历史、更新日志与 2026-10-23 至 11-20 的开发记录整理。数据快照：2026-11-20（v1.10.7）；版本以仓库提交为准。*

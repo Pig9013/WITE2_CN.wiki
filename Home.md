@@ -3,25 +3,25 @@
 > **Gary Grigsby's War in the East 2**（东线战争2）的简体中文汉化，以**独立、可整体删除**的 Mod 形式交付。
 > 不改游戏 EXE、不改原 `.scn`、不覆盖原 CSV；删掉 mod 文件夹，游戏即回到英文原样。
 
-**当前主线：v1.9.16（2026-11-17）** ｜ 仓库 [Pig9013/WITE2_CN](https://github.com/Pig9013/WITE2_CN) ｜ [下载最新版](https://github.com/Pig9013/WITE2_CN/releases/latest) ｜ [更新日志](https://github.com/Pig9013/WITE2_CN/blob/main/CHANGELOG.md)
+**当前主线：v1.9.20（2026-11-19）** ｜ 仓库 [Pig9013/WITE2_CN](https://github.com/Pig9013/WITE2_CN) ｜ [下载最新版](https://github.com/Pig9013/WITE2_CN/releases/latest) ｜ [更新日志](https://github.com/Pig9013/WITE2_CN/blob/main/CHANGELOG.md)
 
 ---
 
 ## 一分钟了解
 
-| 项 | 现状（v1.9.16） |
+| 项 | 现状（v1.9.20） |
 |---|---|
 | 已汉化 | 界面、快捷键提示、表格表头、单位与番号、地名、装备、百科标题与链接、战役简报 |
 | 未覆盖 | `.scn` 里的单位悬停、事件、回合摘要；百科正文在游戏内仍显示英文 |
-| 词典 | 72,550 条（简/台/港/澳四套语言包各 72,550 条） |
-| 字体 | 自带子集字体（DengXian 同 upem 补字）：简 2,447 字形，台 2,282、港/澳 2,284；缺字 0 |
-| 完整性 | payload 135 个文件、checksums 134 条 SHA-256 全通过；188 个场景 CSV 与原始导出行列/表头/BOM 逐项一致 |
+| 词典 | 74,473 条（简/台/港/澳四套语言包各 74,473 条） |
+| 字体 | 自带子集字体（DengXian 同 upem 补字）：简 2,448 字形，台 2,283、港/澳 2,285；缺字 0 |
+| 完整性 | payload 126 个文件、checksums 125 条 SHA-256 全通过；188 个场景 CSV 与原始导出行列/表头/BOM 逐项一致 |
 | 运行方式 | `mod\WitE2CN.exe`：建私有 runtime 副本 + 注入原生文本钩子，只在该副本上生效；副本按**内容签名**同步，装不装 DLC 都适用 |
 | 游戏版本 | Steam 1.05.02；未登记的新构建也会尝试接入，接不上就以英文运行 |
 
 ---
 
-## 最近更新（v1.9.7 → v1.9.16，2026-11-06～17）
+## 最近更新（v1.9.7 → v1.9.20，2026-11-06～19）
 
 | 版本 | 一句话 | 玩家能看到的差别 |
 |---|---|---|
@@ -33,11 +33,13 @@
 | v1.9.12 | 师徽路径走 1024 字节 ANSI 缓冲 + 静态 CRT 的 wcstombs（C locale），中文文件名必然打不开；改为在唯一调用点把单位名还原成英文原名 | 陆军单位详情页的师徽全部回来（空军照旧）；启动与详情页不再卡顿 |
 | v1.9.15 | 地图主要城市恢复中文：地图标签 69,481 条，四套语言包 100% 命中、缺字 0 | 地图上的主要城市、河名、机场标注回到中文；师徽钩子与文本查表确认无交集 |
 | v1.9.16 | 指挥官报告全面修订 + 道路显示开关修好 + 战斗详情表补齐（另订正 AI 空中辅助标签 1,293 键） | 军衔不再显示成“3月”；军衔、国家、最大指挥、武器类型、撤离目的地都有中文；`ctrl-r` 道路开关恢复；战斗后详情表的短码列补齐 |
+| v1.9.17 | 支援单位一览与部队检索修好；同串异义按地址拆分 | 支援单位对话框列名有中文；部队检索不再把 `guard` 当成「近卫」；战斗详情表的 `DIS` 与单位状态的 `DIS` 各译各的 |
+| v1.9.20 | 地面分队名重算 940 条 + 航空部队番号 1,914 条 + 可用航空作战群窗口订正（v1.9.18/v1.9.19 合并发布） | 「第1/第56 步兵师」变成「第56师第1团」；航空队与 AOG 番号成中文；AOG 窗口少若干错译 |
 
-- 本版说明：[Release v1.9.16](https://github.com/Pig9013/WITE2_CN/releases/tag/v1.9.16) ｜ [Release 正文](https://github.com/Pig9013/WITE2_CN/blob/main/docs/Release_v1.9.16.md) ｜ [道路显示失效排查](https://github.com/Pig9013/WITE2_CN/blob/main/docs/道路显示失效排查_v1.9.15.md) ｜ [空军 AI 自动分配排查](https://github.com/Pig9013/WITE2_CN/blob/main/docs/空军AI自动分配_排查_v1.9.15.md)
+- 本版说明：[Release v1.9.20](https://github.com/Pig9013/WITE2_CN/releases/tag/v1.9.20) ｜ [Release 正文](https://github.com/Pig9013/WITE2_CN/blob/main/docs/Release_v1.9.20.md) ｜ [AOG 列表排查](https://github.com/Pig9013/WITE2_CN/blob/main/docs/AOG列表为空排查_v1.9.18.md) ｜ [同串异义与地址特化](https://github.com/Pig9013/WITE2_CN/blob/main/docs/同串异义与地址特化.md) ｜ [道路显示失效排查](https://github.com/Pig9013/WITE2_CN/blob/main/docs/道路显示失效排查_v1.9.15.md) ｜ [空军 AI 自动分配排查](https://github.com/Pig9013/WITE2_CN/blob/main/docs/空军AI自动分配_排查_v1.9.15.md)
 - 完整复盘（数字、判据、局限）：[本次更新总览 v1.9.7→v1.9.9](https://github.com/Pig9013/WITE2_CN/blob/main/docs/本次更新总览_v1.9.7-v1.9.9.md) ｜ [同词多译审计](https://github.com/Pig9013/WITE2_CN/blob/main/docs/同词多译审计_v1.9.10.md) ｜ [扫尾审计](https://github.com/Pig9013/WITE2_CN/blob/main/docs/扫尾审计_v1.9.10.md) ｜ [师徽显示修复](https://github.com/Pig9013/WITE2_CN/blob/main/docs/师徽显示修复_v1.9.11.md)
 - 尚未做的事：[交接件 v1.9.9](https://github.com/Pig9013/WITE2_CN/blob/main/docs/交接_v1.9.9.md)
-- 逐版说明：[CHANGELOG](https://github.com/Pig9013/WITE2_CN/blob/main/CHANGELOG.md) ｜ [Release v1.9.16](https://github.com/Pig9013/WITE2_CN/releases/tag/v1.9.16)
+- 逐版说明：[CHANGELOG](https://github.com/Pig9013/WITE2_CN/blob/main/CHANGELOG.md) ｜ [Release v1.9.20](https://github.com/Pig9013/WITE2_CN/releases/tag/v1.9.20)
 
 ---
 
@@ -90,4 +92,4 @@
 
 ---
 
-*本 wiki 依据仓库提交历史、更新日志与 2026-10-23 至 11-17 的开发记录整理。数据快照：2026-11-17（v1.9.16）；版本以仓库提交为准。*
+*本 wiki 依据仓库提交历史、更新日志与 2026-10-23 至 11-19 的开发记录整理。数据快照：2026-11-19（v1.9.20）；版本以仓库提交为准。*
